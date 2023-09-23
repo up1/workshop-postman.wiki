@@ -1,3 +1,6 @@
+## Miro Boards
+* [Postman #1](https://miro.com/app/board/uXjVMiR-w-E=/?share_link_id=622849153196)
+
 ## Resources
 * [Postman public api](https://www.postman.com/explore)
 
